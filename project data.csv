@@ -1,0 +1,263 @@
+Timestamp,What is your age? ,What is your gender?,What is your annual family income in INR?,What is your place of current residence?,What is your current status?,Do you stay with / away from any of your family members currently?,How much time do you spend working/studying daily on an average?,How much time do you spend on hobbies on a daily basis? ,How much time do you spend on personal needs?,"How many hours a day do you spend with your family and relatives? (parents, pets, etc.)",How much time do you spend with your partner? ,How many hours a day do you spend with friends?,"On a scale of 0-5, how much do your prevailing health issues affect your happiness?","On a scale of 0-5, how would you rate your overall happiness?"
+2022-12-04 09:52:49.699,25,Male,More than 12 Lakhs,Suburbs,"Full Time Employed, Self-employed",away from my family,3-5.5 hrs,6-8.5 hrs,9-11.5 hrs,0-0.5 hrs,3-5.5 hrs,1-2.5 hrs,3,4
+2022-12-04 09:55:57.855,21,Female,2 Lakhs - 6 Lakhs,Suburbs,"Student, Part Time Employed",away from my family,9-11.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,3-5.5 hrs,0,4
+2022-12-04 10:01:55.984,18,Female,Less than 2 Lakhs,Urban,Student,away from my family,3-5.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,3,3
+2022-12-04 10:07:32.363,22,Male,2 Lakhs - 6 Lakhs,Suburbs,Student,away from my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,3-5.5 hrs,6-8.5 hrs,3,4
+2022-12-04 10:16:02.855,20,Female,More than 12 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,2,3
+2022-12-04 10:30:06.125,18,Female,2 Lakhs - 6 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,3-5.5 hrs,3-5.5 hrs,3,2
+2022-12-04 10:33:32.837,19,Male,More than 12 Lakhs,Urban,Student,with my family,0-0.5 hrs,1-2.5 hrs,12+ hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,2,3
+2022-12-04 10:38:38.104,19,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3,2
+2022-12-04 10:55:04.407,19,Female,More than 12 Lakhs,Suburbs,Student,away from my family,6-8.5 hrs,3-5.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,1,3
+2022-12-04 11:09:28.354,19,Female,More than 12 Lakhs,Urban,Student,with my family,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,3-5.5 hrs,1,3
+2022-12-04 11:29:31.343,22,Male,Less than 2 Lakhs,Urban,Student,away from my family,6-8.5 hrs,3-5.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,12+ hrs,0,3
+2022-12-04 11:34:51.350,21,Male,Less than 2 Lakhs,Suburbs,Student,away from my family,9-11.5 hrs,0-0.5 hrs,3-5.5 hrs,0-0.5 hrs,9-11.5 hrs,12+ hrs,0,4
+2022-12-04 11:35:42.373,21,Male,2 Lakhs - 6 Lakhs,Urban,Student,away from my family,3-5.5 hrs,0-0.5 hrs,12+ hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,0,4
+2022-12-04 11:36:32.253,22,Male,6 Lakhs - 12 Lakhs,Suburbs,Student,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,3,4
+2022-12-04 11:37:49.483,22,Female,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,4,2
+2022-12-04 11:39:08.170,21,Female,2 Lakhs - 6 Lakhs,Urban,Student,away from my family,1-2.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,3-5.5 hrs,1-2.5 hrs,1,4
+2022-12-04 11:39:30.260,22,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,6-8.5 hrs,0-0.5 hrs,6-8.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,0,3
+2022-12-04 11:42:18.719,50,Male,More than 12 Lakhs,Urban,Full Time Employed,with my family,9-11.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,1,4
+2022-12-04 11:44:03.782,21,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,3,3
+2022-12-04 11:45:14.161,22,Male,2 Lakhs - 6 Lakhs,Urban,"Student, Self-employed",away from my family,6-8.5 hrs,0-0.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,1,1
+2022-12-04 11:46:27.111,16,Male,6 Lakhs - 12 Lakhs,Urban,Student,with my family,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3,3
+2022-12-04 11:47:08.909,20,Male,More than 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,4,2
+2022-12-04 11:47:20.605,20,Female,More than 12 Lakhs,Suburbs,Student,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,3,3
+2022-12-04 11:47:30.861,22,Female,Less than 2 Lakhs,Urban,Student,away from my family,6-8.5 hrs,3-5.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0,5
+2022-12-04 11:48:04.851,23,Female,6 Lakhs - 12 Lakhs,Urban,Unemployed,with my family,3-5.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,4,4
+2022-12-04 11:48:09.397,19,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,2,3
+2022-12-04 11:48:23.204,19,Male,More than 12 Lakhs,Urban,Student,with my family,3-5.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,4,3
+2022-12-04 11:49:07.385,21,Male,6 Lakhs - 12 Lakhs,Urban,Student,with my family,1-2.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,0,3
+2022-12-04 11:50:01.383,21,Male,Less than 2 Lakhs,Urban,Student,away from my family,1-2.5 hrs,6-8.5 hrs,9-11.5 hrs,0-0.5 hrs,1-2.5 hrs,3-5.5 hrs,1,5
+2022-12-04 11:50:12.428,21,Male,2 Lakhs - 6 Lakhs,Urban,Part Time Employed,away from my family,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,1,2
+2022-12-04 11:50:58.579,34,Male,More than 12 Lakhs,Urban,Full Time Employed,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,3-5.5 hrs,0-0.5 hrs,1,3
+2022-12-04 11:51:33.911,21,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,4,4
+2022-12-04 11:52:16.800,21,Female,Less than 2 Lakhs,Suburbs,Student,away from my family,3-5.5 hrs,0-0.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,5,2
+2022-12-04 11:54:30.461,22,Male,Less than 2 Lakhs,Urban,Student,away from my family,3-5.5 hrs,0-0.5 hrs,6-8.5 hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,3,4
+2022-12-04 11:54:32.068,22,Female,Less than 2 Lakhs,Urban,Student,with my family,1-2.5 hrs,0-0.5 hrs,3-5.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,5,3
+2022-12-04 11:54:36.030,21,Male,More than 12 Lakhs,Rural,Student,away from my family,1-2.5 hrs,6-8.5 hrs,3-5.5 hrs,0-0.5 hrs,3-5.5 hrs,6-8.5 hrs,3,3
+2022-12-04 11:54:55.644,20,Female,Less than 2 Lakhs,Urban,Student,with my family,12+ hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,4,2
+2022-12-04 11:55:07.742,20,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,1-2.5 hrs,1-2.5 hrs,6-8.5 hrs,3-5.5 hrs,0-0.5 hrs,3-5.5 hrs,1,4
+2022-12-04 11:56:09.136,22,Female,Less than 2 Lakhs,Urban,Student,away from my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,4,3
+2022-12-04 11:56:19.199,21,Female,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,3-5.5 hrs,6-8.5 hrs,2,2
+2022-12-04 11:56:58.403,20,Male,2 Lakhs - 6 Lakhs,Urban,Student,away from my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,1,4
+2022-12-04 11:57:40.861,22,Male,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,6-8.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,1,4
+2022-12-04 11:58:28.019,26,Male,6 Lakhs - 12 Lakhs,Urban,Full Time Employed,with my family,6-8.5 hrs,3-5.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,1,4
+2022-12-04 11:58:33.984,21,Female,6 Lakhs - 12 Lakhs,Suburbs,Unemployed,with my family,6-8.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,2,2
+2022-12-04 12:00:00.405,19,Female,6 Lakhs - 12 Lakhs,Suburbs,"Student, Unemployed",away from my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,3-5.5 hrs,0,4
+2022-12-04 12:00:07.693,19,Female,More than 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0,2
+2022-12-04 12:01:35.314,20,Male,6 Lakhs - 12 Lakhs,Suburbs,Student,away from my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,3-5.5 hrs,3,3
+2022-12-04 12:02:50.139,23,Male,More than 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,3,2
+2022-12-04 12:03:58.024,18,Male,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,4,4
+2022-12-04 12:04:17.163,22,Female,Less than 2 Lakhs,Urban,Student,away from my family,3-5.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,5,0
+2022-12-04 12:06:18.800,17,Male,Less than 2 Lakhs,Urban,Student,with my family,3-5.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,5,0
+2022-12-04 12:07:05.870,21,Male,2 Lakhs - 6 Lakhs,Suburbs,Student,away from my family,3-5.5 hrs,0-0.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,12+ hrs,4,2
+2022-12-04 12:08:34.481,20,Male,More than 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,2,2
+2022-12-04 12:09:10.812,21,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,1-2.5 hrs,3-5.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,2,4
+2022-12-04 12:09:24.362,20,Female,More than 12 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,0,3
+2022-12-04 12:09:39.642,20,Male,Less than 2 Lakhs,Rural,Student,away from my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3,1
+2022-12-04 12:09:43.240,20,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,1-2.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,1,4
+2022-12-04 12:11:24.885,22,Male,2 Lakhs - 6 Lakhs,Urban,Student,away from my family,1-2.5 hrs,3-5.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,1,3
+2022-12-04 12:12:13.801,20,Male,Less than 2 Lakhs,Urban,Student,away from my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,3,2
+2022-12-04 12:12:52.325,23,Male,2 Lakhs - 6 Lakhs,Suburbs,Full Time Employed,with my family,1-2.5 hrs,0-0.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,4,3
+2022-12-04 12:12:54.349,22,Male,More than 12 Lakhs,Urban,Student,away from my family,3-5.5 hrs,0-0.5 hrs,12+ hrs,0-0.5 hrs,0-0.5 hrs,12+ hrs,5,1
+2022-12-04 12:13:10.576,26,Female,More than 12 Lakhs,Suburbs,Student,away from my family,9-11.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,3-5.5 hrs,0-0.5 hrs,1,2
+2022-12-04 12:13:39.516,21,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,1-2.5 hrs,1-2.5 hrs,9-11.5 hrs,9-11.5 hrs,0-0.5 hrs,1-2.5 hrs,1,3
+2022-12-04 12:15:31.523,53,Male,Less than 2 Lakhs,Rural,Self-employed,away from my family,6-8.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0,4
+2022-12-04 12:16:26.276,21,Male,6 Lakhs - 12 Lakhs,Urban,Student,with my family,0-0.5 hrs,3-5.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,5,3
+2022-12-04 12:16:53.137,22,Female,6 Lakhs - 12 Lakhs,Urban,Part Time Employed,with my family,6-8.5 hrs,0-0.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3,2
+2022-12-04 12:17:56.532,21,Male,Less than 2 Lakhs,Suburbs,Student,with my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,3-5.5 hrs,2,3
+2022-12-04 12:18:29.340,22,Male,Less than 2 Lakhs,Suburbs,Student,with my family,1-2.5 hrs,0-0.5 hrs,9-11.5 hrs,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,3,1
+2022-12-04 12:18:55.100,21,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,0,3
+2022-12-04 12:18:55.930,23,Female,More than 12 Lakhs,Urban,Full Time Employed,with my family,9-11.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,2,3
+2022-12-04 12:18:57.908,19,Female,6 Lakhs - 12 Lakhs,Urban,"Student, Part Time Employed",away from my family,6-8.5 hrs,0-0.5 hrs,12+ hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,0,3
+2022-12-04 12:19:14.749,19,Female,More than 12 Lakhs,Urban,Student,with my family,1-2.5 hrs,1-2.5 hrs,12+ hrs,0-0.5 hrs,12+ hrs,0-0.5 hrs,5,3
+2022-12-04 12:19:40.695,19,Female,More than 12 Lakhs,Urban,Student,with my family,9-11.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,3-5.5 hrs,0,4
+2022-12-04 12:20:03.905,21,Female,Less than 2 Lakhs,Suburbs,Student,away from my family,1-2.5 hrs,0-0.5 hrs,12+ hrs,0-0.5 hrs,1-2.5 hrs,1-2.5 hrs,1,2
+2022-12-04 12:20:08.271,23,Male,More than 12 Lakhs,Rural,Full Time Employed,with my family,6-8.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0,3
+2022-12-04 12:20:14.696,38,Male,More than 12 Lakhs,Urban,Full Time Employed,with my family,9-11.5 hrs,1-2.5 hrs,6-8.5 hrs,3-5.5 hrs,1-2.5 hrs,1-2.5 hrs,4,4
+2022-12-04 12:20:43.418,18,Male,2 Lakhs - 6 Lakhs,Urban,Student,away from my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0,5
+2022-12-04 12:21:19.739,27,Female,More than 12 Lakhs,Urban,Full Time Employed,with my family,9-11.5 hrs,0-0.5 hrs,9-11.5 hrs,6-8.5 hrs,3-5.5 hrs,3-5.5 hrs,3,4
+2022-12-04 12:21:24.761,19,Male,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,6-8.5 hrs,0-0.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,3-5.5 hrs,4,2
+2022-12-04 12:21:28.229,20,Female,More than 12 Lakhs,Urban,"Student, Part Time Employed",away from my family,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,3-5.5 hrs,5,2
+2022-12-04 12:23:12.295,21,Male,Less than 2 Lakhs,Urban,Student,away from my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,4,3
+2022-12-04 12:23:18.990,23,Male,6 Lakhs - 12 Lakhs,Urban,Full Time Employed,with my family,6-8.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,1,1
+2022-12-04 12:23:34.313,18,Female,Less than 2 Lakhs,Urban,Student,with my family,1-2.5 hrs,0-0.5 hrs,12+ hrs,3-5.5 hrs,0-0.5 hrs,6-8.5 hrs,3,3
+2022-12-04 12:25:11.039,19,Female,2 Lakhs - 6 Lakhs,Rural,Student,away from my family,6-8.5 hrs,0-0.5 hrs,12+ hrs,0-0.5 hrs,0-0.5 hrs,3-5.5 hrs,3,4
+2022-12-04 12:26:34.365,50,Male,More than 12 Lakhs,Urban,Full Time Employed,with my family,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,3-5.5 hrs,3-5.5 hrs,0-0.5 hrs,4,4
+2022-12-04 12:26:44.555,21,Male,2 Lakhs - 6 Lakhs,Urban,"Student, Unemployed",with my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,1,3
+2022-12-04 12:27:48.467,20,Male,2 Lakhs - 6 Lakhs,Suburbs,Student,with my family,3-5.5 hrs,0-0.5 hrs,6-8.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,3,2
+2022-12-04 12:28:03.190,22,Male,Less than 2 Lakhs,Urban,Student,away from my family,3-5.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,6-8.5 hrs,1,1
+2022-12-04 12:28:10.083,22,Female,Less than 2 Lakhs,Urban,"Student, Part Time Employed",with my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3,3
+2022-12-04 12:28:36.743,46,Female,Less than 2 Lakhs,Urban,Part Time Employed,with my family,12+ hrs,3-5.5 hrs,3-5.5 hrs,6-8.5 hrs,6-8.5 hrs,0-0.5 hrs,1,4
+2022-12-04 12:29:07.754,22,Female,2 Lakhs - 6 Lakhs,Urban,Full Time Employed,with my family,1-2.5 hrs,0-0.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0,2
+2022-12-04 12:29:13.903,20,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,0-0.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,3-5.5 hrs,3,4
+2022-12-04 12:29:23.017,22,Male,6 Lakhs - 12 Lakhs,Suburbs,Student,with my family,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,3,2
+2022-12-04 12:29:58.172,23,Female,Less than 2 Lakhs,Urban,Student,with my family,1-2.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0,1
+2022-12-04 12:30:21.060,20,Female,6 Lakhs - 12 Lakhs,Rural,Student,away from my family,0-0.5 hrs,0-0.5 hrs,12+ hrs,0-0.5 hrs,3-5.5 hrs,1-2.5 hrs,3,2
+2022-12-04 12:30:25.208,22,Male,2 Lakhs - 6 Lakhs,Suburbs,Student,with my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,3-5.5 hrs,0-0.5 hrs,3-5.5 hrs,0,3
+2022-12-04 12:31:00.613,19,Female,2 Lakhs - 6 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,4,1
+2022-12-04 12:31:13.760,20,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,3-5.5 hrs,1,4
+2022-12-04 12:31:13.908,22,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,0,3
+2022-12-04 12:31:54.105,24,Male,More than 12 Lakhs,Suburbs,Full Time Employed,with my family,9-11.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,4,3
+2022-12-04 12:32:24.633,24,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0,1
+2022-12-04 12:32:26.445,21,Female,More than 12 Lakhs,Urban,Student,away from my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,12+ hrs,3-5.5 hrs,1,4
+2022-12-04 12:32:37.528,22,Female,2 Lakhs - 6 Lakhs,Urban,"Student, Unemployed",with my family,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,4,3
+2022-12-04 12:32:37.533,17,Male,Less than 2 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,2,3
+2022-12-04 12:32:57.620,21,Female,More than 12 Lakhs,Urban,Unemployed,with my family,9-11.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,1,4
+2022-12-04 12:33:08.574,22,Male,2 Lakhs - 6 Lakhs,Suburbs,Full Time Employed,with my family,0-0.5 hrs,0-0.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,2,1
+2022-12-04 12:33:54.041,46,Male,2 Lakhs - 6 Lakhs,Urban,Self-employed,with my family,12+ hrs,0-0.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0,5
+2022-12-04 12:33:55.117,20,Female,2 Lakhs - 6 Lakhs,Urban,Student,away from my family,1-2.5 hrs,0-0.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,6-8.5 hrs,4,2
+2022-12-04 12:33:56.210,22,Female,2 Lakhs - 6 Lakhs,Suburbs,Student,away from my family,12+ hrs,3-5.5 hrs,9-11.5 hrs,6-8.5 hrs,12+ hrs,6-8.5 hrs,1,3
+2022-12-04 12:34:06.443,22,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,4,4
+2022-12-04 12:34:22.587,22,Female,2 Lakhs - 6 Lakhs,Rural,Student,away from my family,12+ hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,2,4
+2022-12-04 12:34:49.533,20,Male,Less than 2 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,0,1
+2022-12-04 12:35:18.901,20,Female,More than 12 Lakhs,Urban,Student,away from my family,12+ hrs,0-0.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,6-8.5 hrs,3,4
+2022-12-04 12:35:23.373,21,Female,6 Lakhs - 12 Lakhs,Urban,"Student, Unemployed",away from my family,6-8.5 hrs,0-0.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,2,2
+2022-12-04 12:35:37.575,21,Female,2 Lakhs - 6 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,12+ hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,0,3
+2022-12-04 12:36:26.937,20,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,6-8.5 hrs,0-0.5 hrs,3-5.5 hrs,4,4
+2022-12-04 12:36:35.163,21,Male,Less than 2 Lakhs,Suburbs,Student,with my family,3-5.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,3,2
+2022-12-04 12:39:12.647,18,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,3-5.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,4,2
+2022-12-04 12:40:21.717,19,Female,6 Lakhs - 12 Lakhs,Urban,"Student, Unemployed",away from my family,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3-5.5 hrs,2,4
+2022-12-04 12:40:49.485,20,Female,More than 12 Lakhs,Urban,Student,with my family,3-5.5 hrs,6-8.5 hrs,6-8.5 hrs,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,1,4
+2022-12-04 12:41:32.546,20,Female,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,1-2.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,12+ hrs,5,1
+2022-12-04 12:42:12.835,21,Female,2 Lakhs - 6 Lakhs,Urban,Student,away from my family,0-0.5 hrs,0-0.5 hrs,12+ hrs,1-2.5 hrs,0-0.5 hrs,6-8.5 hrs,2,1
+2022-12-04 12:42:13.079,22,Male,Less than 2 Lakhs,Urban,Student,with my family,3-5.5 hrs,0-0.5 hrs,6-8.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,2,2
+2022-12-04 12:43:11.236,20,Male,6 Lakhs - 12 Lakhs,Suburbs,Student,away from my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,1,4
+2022-12-04 12:44:09.435,22,Female,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,3,3
+2022-12-04 12:45:02.244,40,Female,More than 12 Lakhs,Urban,Self-employed,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,0,5
+2022-12-04 12:45:25.256,27,Male,More than 12 Lakhs,Urban,Full Time Employed,away from my family,9-11.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3,2
+2022-12-04 12:45:37.727,22,Female,More than 12 Lakhs,Urban,Student,away from my family,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,2,3
+2022-12-04 12:49:06.758,37,Male,2 Lakhs - 6 Lakhs,Urban,Full Time Employed,with my family,9-11.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,5,0
+2022-12-04 12:49:42.611,22,Male,More than 12 Lakhs,Urban,Student,away from my family,1-2.5 hrs,3-5.5 hrs,3-5.5 hrs,1-2.5 hrs,12+ hrs,12+ hrs,4,3
+2022-12-04 12:50:15.408,21,Other,6 Lakhs - 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0,4
+2022-12-04 12:50:28.442,22,Male,More than 12 Lakhs,Urban,"Student, Part Time Employed",away from my family,6-8.5 hrs,0-0.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,1,4
+2022-12-04 12:54:48.766,19,Female,More than 12 Lakhs,Urban,Student,with my family,1-2.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,4,3
+2022-12-04 12:57:32.104,19,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,3-5.5 hrs,0,2
+2022-12-04 12:59:43.156,20,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,3-5.5 hrs,9-11.5 hrs,9-11.5 hrs,0-0.5 hrs,6-8.5 hrs,2,3
+2022-12-04 12:59:45.735,24,Male,6 Lakhs - 12 Lakhs,Urban,Student,with my family,3-5.5 hrs,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,1-2.5 hrs,2,5
+2022-12-04 13:00:02.386,20,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,12+ hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,1,2
+2022-12-04 13:00:46.161,19,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,1-2.5 hrs,3-5.5 hrs,9-11.5 hrs,3-5.5 hrs,1-2.5 hrs,6-8.5 hrs,0,4
+2022-12-04 13:01:56.826,22,Male,Less than 2 Lakhs,Urban,Student,away from my family,9-11.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,1,3
+2022-12-04 13:05:20.230,24,Male,Less than 2 Lakhs,Rural,Student,away from my family,12+ hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,0,4
+2022-12-04 13:06:10.415,19,Female,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,1-2.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,4,3
+2022-12-04 13:08:09.843,36,Female,2 Lakhs - 6 Lakhs,Urban,Self-employed,with my family,9-11.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,1,1
+2022-12-04 13:10:55.589,21,Other,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,1,1
+2022-12-04 13:13:52.587,19,Female,2 Lakhs - 6 Lakhs,Rural,Student,away from my family,1-2.5 hrs,3-5.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,3,3
+2022-12-04 13:15:43.470,19,Male,6 Lakhs - 12 Lakhs,Urban,Student,with my family,1-2.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,2,4
+2022-12-04 13:16:39.748,21,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,6-8.5 hrs,0-0.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,1,3
+2022-12-04 13:21:58.019,18,Female,Less than 2 Lakhs,Urban,Student,away from my family,6-8.5 hrs,0-0.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,2,2
+2022-12-04 13:25:23.966,20,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,1-2.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,1,5
+2022-12-04 13:32:40.042,21,Male,6 Lakhs - 12 Lakhs,Urban,"Student, Self-employed",with my family,1-2.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,12+ hrs,0-0.5 hrs,0,3
+2022-12-04 13:33:17.853,23,Female,6 Lakhs - 12 Lakhs,Suburbs,"Student, Full Time Employed",away from my family,12+ hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0,3
+2022-12-04 13:40:46.801,18,Female,More than 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,12+ hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0,5
+2022-12-04 14:07:21.412,20,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,12+ hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,1,4
+2022-12-04 14:15:53.633,21,Male,Less than 2 Lakhs,Urban,Student,with my family,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,2,4
+2022-12-04 14:26:31.794,20,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,1,3
+2022-12-04 14:41:26.860,20,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,1,2
+2022-12-04 14:50:54.889,23,Male,More than 12 Lakhs,Urban,Full Time Employed,away from my family,3-5.5 hrs,6-8.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,3-5.5 hrs,4,2
+2022-12-04 14:54:44.770,20,Male,2 Lakhs - 6 Lakhs,Rural,Student,away from my family,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,1-2.5 hrs,4,3
+2022-12-04 15:16:59.370,19,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,1-2.5 hrs,0-0.5 hrs,12+ hrs,12+ hrs,1-2.5 hrs,0-0.5 hrs,1,3
+2022-12-04 15:19:22.861,23,Male,More than 12 Lakhs,Suburbs,Full Time Employed,with my family,1-2.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3,1
+2022-12-04 16:09:48.896,23,Male,More than 12 Lakhs,Urban,Full Time Employed,away from my family,9-11.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,0,0
+2022-12-04 16:51:22.832,22,Female,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,1-2.5 hrs,0-0.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,4,2
+2022-12-04 17:46:33.006,20,Female,Less than 2 Lakhs,Rural,Student,away from my family,3-5.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,3,3
+2022-12-04 19:35:37.564,19,Male,Less than 2 Lakhs,Rural,Student,away from my family,3-5.5 hrs,1-2.5 hrs,12+ hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,0,4
+2022-12-04 19:38:37.854,30,Male,More than 12 Lakhs,Urban,Full Time Employed,with my family,0-0.5 hrs,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,4,2
+2022-12-04 20:12:04.417,20,Male,Less than 2 Lakhs,Rural,Student,away from my family,6-8.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,9-11.5 hrs,1,4
+2022-12-04 20:17:17.762,42,Male,More than 12 Lakhs,Urban,Full Time Employed,with my family,9-11.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3,4
+2022-12-04 20:32:57.218,31,Male,2 Lakhs - 6 Lakhs,Urban,Self-employed,with my family,9-11.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0,3
+2022-12-04 21:13:33.654,18,Female,Less than 2 Lakhs,Urban,Student,with my family,1-2.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,1,2
+2022-12-04 21:15:20.234,19,Female,More than 12 Lakhs,Urban,Student,with my family,1-2.5 hrs,0-0.5 hrs,9-11.5 hrs,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,3,4
+2022-12-04 21:34:24.585,19,Female,Less than 2 Lakhs,Urban,Student,away from my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,4,2
+2022-12-04 21:54:39.728,47,Male,More than 12 Lakhs,Urban,Self-employed,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0,4
+2022-12-04 21:56:42.191,32,Male,More than 12 Lakhs,Rural,Full Time Employed,away from my family,9-11.5 hrs,0-0.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,1,3
+2022-12-04 22:01:54.201,21,Female,2 Lakhs - 6 Lakhs,Urban,Student,with my family,6-8.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,1,2
+2022-12-04 22:09:22.454,39,Female,Less than 2 Lakhs,Urban,Unemployed,with my family,1-2.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0,4
+2022-12-04 22:10:31.981,34,Male,6 Lakhs - 12 Lakhs,Urban,"Full Time Employed, Unemployed",with my family,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,0,4
+2022-12-04 22:10:47.278,31,Female,Less than 2 Lakhs,Urban,Full Time Employed,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0,2
+2022-12-04 22:12:40.537,20,Male,More than 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,0,4
+2022-12-04 22:15:48.613,24,Male,Less than 2 Lakhs,Urban,Student,away from my family,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,3,3
+2022-12-04 22:17:08.504,28,Male,2 Lakhs - 6 Lakhs,Urban,"Student, Self-employed",away from my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,0,1
+2022-12-04 22:18:02.332,20,Male,2 Lakhs - 6 Lakhs,Urban,"Student, Unemployed",away from my family,1-2.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,12+ hrs,5,2
+2022-12-04 22:21:39.001,36,Male,6 Lakhs - 12 Lakhs,Rural,Full Time Employed,with my family,3-5.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,2,1
+2022-12-04 22:22:44.814,38,Male,6 Lakhs - 12 Lakhs,Urban,Full Time Employed,with my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,3-5.5 hrs,3-5.5 hrs,0-0.5 hrs,4,3
+2022-12-04 22:26:31.007,38,Male,More than 12 Lakhs,Urban,Full Time Employed,with my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0,3
+2022-12-04 22:26:54.423,21,Female,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,6-8.5 hrs,5,4
+2022-12-04 22:30:01.110,49,Male,More than 12 Lakhs,Urban,Full Time Employed,with my family,0-0.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,1,2
+2022-12-04 22:44:30.492,26,Male,6 Lakhs - 12 Lakhs,Rural,Full Time Employed,with my family,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0,3
+2022-12-04 22:48:36.757,19,Female,2 Lakhs - 6 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0,3
+2022-12-04 22:53:23.503,19,Male,2 Lakhs - 6 Lakhs,Suburbs,Student,away from my family,1-2.5 hrs,3-5.5 hrs,6-8.5 hrs,0-0.5 hrs,1-2.5 hrs,12+ hrs,3,3
+2022-12-04 22:55:52.573,43,Female,6 Lakhs - 12 Lakhs,Urban,Unemployed,with my family,1-2.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,2,4
+2022-12-04 22:57:26.014,17,Female,2 Lakhs - 6 Lakhs,Urban,Student,with my family,3-5.5 hrs,0-0.5 hrs,6-8.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,1,3
+2022-12-04 22:58:31.244,18,Female,2 Lakhs - 6 Lakhs,Suburbs,Student,with my family,6-8.5 hrs,3-5.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,6-8.5 hrs,2,3
+2022-12-04 23:09:55.563,48,Female,Less than 2 Lakhs,Suburbs,Home maker ,with my family,9-11.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0,3
+2022-12-04 23:10:24.666,21,Female,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,3-5.5 hrs,0-0.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,2,3
+2022-12-04 23:43:51.637,19,Female,Less than 2 Lakhs,Urban,Student,away from my family,1-2.5 hrs,0-0.5 hrs,12+ hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,3,3
+2022-12-04 23:48:33.096,23,Female,Less than 2 Lakhs,Urban,"Student, Self-employed",away from my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,3,1
+2022-12-04 23:48:49.263,21,Female,More than 12 Lakhs,Urban,Full Time Employed,with my family,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,1,3
+2022-12-05 00:18:31.374,21,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,3,2
+2022-12-05 00:24:52.463,33,Female,Less than 2 Lakhs,Urban,Student,away from my family,1-2.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,6-8.5 hrs,2,2
+2022-12-05 00:37:46.955,24,Male,2 Lakhs - 6 Lakhs,Suburbs,Student,away from my family,3-5.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,1,4
+2022-12-05 00:37:55.582,48,Female,2 Lakhs - 6 Lakhs,Rural,Business,with my family,6-8.5 hrs,1-2.5 hrs,9-11.5 hrs,3-5.5 hrs,3-5.5 hrs,1-2.5 hrs,0,4
+2022-12-05 00:48:29.950,27,Male,6 Lakhs - 12 Lakhs,Urban,Full Time Employed,with my family,9-11.5 hrs,0-0.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,4,2
+2022-12-05 00:49:39.176,31,Male,More than 12 Lakhs,Urban,Full Time Employed,with my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,3,0
+2022-12-05 01:15:32.985,30,Male,6 Lakhs - 12 Lakhs,Urban,Full Time Employed,with my family,1-2.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,5,1
+2022-12-05 01:25:21.156,19,Male,6 Lakhs - 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,12+ hrs,3-5.5 hrs,0-0.5 hrs,3-5.5 hrs,1,4
+2022-12-05 01:29:52.686,21,Female,Less than 2 Lakhs,Urban,"Student, Part Time Employed",away from my family,6-8.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,2,1
+2022-12-05 01:33:26.183,50,Male,6 Lakhs - 12 Lakhs,Urban,Self-employed,with my family,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,9-11.5 hrs,1-2.5 hrs,3,4
+2022-12-05 02:05:40.084,49,Male,Less than 2 Lakhs,Rural,Self-employed,with my family,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,4,2
+2022-12-05 02:09:48.430,31,Female,More than 12 Lakhs,Urban,Full Time Employed,with my family,9-11.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,1,4
+2022-12-05 02:11:18.906,18,Female,2 Lakhs - 6 Lakhs,Suburbs,Student,with my family,1-2.5 hrs,3-5.5 hrs,9-11.5 hrs,3-5.5 hrs,0-0.5 hrs,3-5.5 hrs,4,4
+2022-12-05 02:35:20.801,30,Male,6 Lakhs - 12 Lakhs,Urban,"Student, Full Time Employed",with my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,6-8.5 hrs,0-0.5 hrs,0,4
+2022-12-05 02:39:29.859,18,Female,More than 12 Lakhs,Urban,Student,away from my family,0-0.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,4,2
+2022-12-05 02:45:42.808,23,Female,6 Lakhs - 12 Lakhs,Urban,"Unemployed, house wife ",away from my family,6-8.5 hrs,3-5.5 hrs,6-8.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,0,5
+2022-12-05 02:47:07.084,48,Male,More than 12 Lakhs,Urban,Full Time Employed,with my family,6-8.5 hrs,0-0.5 hrs,9-11.5 hrs,3-5.5 hrs,3-5.5 hrs,1-2.5 hrs,1,4
+2022-12-05 02:54:22.545,23,Male,2 Lakhs - 6 Lakhs,Urban,Self-employed,with my family,9-11.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,0-0.5 hrs,1,5
+2022-12-05 03:13:10.430,50,Female,6 Lakhs - 12 Lakhs,Urban,Self-employed,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,6-8.5 hrs,6-8.5 hrs,0-0.5 hrs,0,4
+2022-12-05 03:46:56.104,22,Female,6 Lakhs - 12 Lakhs,Suburbs,Student,away from my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,2,3
+2022-12-05 04:00:55.145,56,Male,More than 12 Lakhs,Urban,Self-employed,with my family,9-11.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0,4
+2022-12-05 04:03:02.343,21,Female,2 Lakhs - 6 Lakhs,Urban,Student,with my family,3-5.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,3,2
+2022-12-05 04:05:32.688,47,Female,2 Lakhs - 6 Lakhs,Rural,Unemployed,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,12+ hrs,0-0.5 hrs,1-2.5 hrs,0,5
+2022-12-05 04:08:03.152,21,Female,2 Lakhs - 6 Lakhs,Suburbs,Student,with my family,3-5.5 hrs,3-5.5 hrs,9-11.5 hrs,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,3,2
+2022-12-05 04:50:17.374,23,Female,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,6-8.5 hrs,4,1
+2022-12-05 05:12:29.696,23,Male,6 Lakhs - 12 Lakhs,Urban,Self-employed,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,3-5.5 hrs,3-5.5 hrs,1-2.5 hrs,1,3
+2022-12-05 05:43:09.969,31,Female,6 Lakhs - 12 Lakhs,Urban,Unemployed,with my family,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,0,4
+2022-12-05 06:35:39.339,21,Female,6 Lakhs - 12 Lakhs,Urban,Student,with my family,3-5.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,3-5.5 hrs,1,2
+2022-12-05 06:44:22.691,32,Female,2 Lakhs - 6 Lakhs,Urban,Full Time Employed,with my family,12+ hrs,0-0.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,3,4
+2022-12-05 06:55:37.235,22,Male,Less than 2 Lakhs,Rural,"Student, Self-employed",with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,3-5.5 hrs,0-0.5 hrs,0-0.5 hrs,1,3
+2022-12-05 07:33:12.637,19,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,3-5.5 hrs,1-2.5 hrs,12+ hrs,6-8.5 hrs,0-0.5 hrs,6-8.5 hrs,1,4
+2022-12-05 08:03:53.510,20,Female,2 Lakhs - 6 Lakhs,Urban,Student,with my family,6-8.5 hrs,1-2.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,5,4
+2022-12-05 08:18:56.024,47,Female,Less than 2 Lakhs,Urban,Home maker,with my family,1-2.5 hrs,0-0.5 hrs,3-5.5 hrs,3-5.5 hrs,6-8.5 hrs,0-0.5 hrs,1,3
+2022-12-05 08:20:46.925,45,Female,2 Lakhs - 6 Lakhs,Urban,Home maker,with my family,3-5.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,1,3
+2022-12-05 08:39:00.036,41,Female,2 Lakhs - 6 Lakhs,Suburbs,Full Time Employed,with my family,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,2,4
+2022-12-05 08:42:15.559,39,Female,6 Lakhs - 12 Lakhs,Urban,Full Time Employed,with my family,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,1,3
+2022-12-05 08:43:01.557,22,Male,Less than 2 Lakhs,Urban,Student,with my family,1-2.5 hrs,1-2.5 hrs,6-8.5 hrs,3-5.5 hrs,0-0.5 hrs,3-5.5 hrs,0,4
+2022-12-05 08:50:49.048,21,Male,Less than 2 Lakhs,Rural,Student,away from my family,9-11.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,3,4
+2022-12-05 08:55:17.115,20,Female,Less than 2 Lakhs,Urban,Student,away from my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,2,3
+2022-12-05 09:05:49.670,23,Male,Less than 2 Lakhs,Rural,Student,with my family,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3,5
+2022-12-05 09:06:39.330,22,Female,Less than 2 Lakhs,Rural,Student,away from my family,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,4,3
+2022-12-05 09:07:20.043,22,Female,2 Lakhs - 6 Lakhs,Rural,Student,away from my family,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,5,1
+2022-12-05 09:10:05.892,43,Female,Less than 2 Lakhs,Urban,Unemployed,with my family,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,3,3
+2022-12-05 09:11:02.333,23,Male,Less than 2 Lakhs,Urban,Student,away from my family,0-0.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,6-8.5 hrs,3,4
+2022-12-05 09:35:49.640,21,Female,Less than 2 Lakhs,Rural,Student,away from my family,1-2.5 hrs,1-2.5 hrs,3-5.5 hrs,3-5.5 hrs,0-0.5 hrs,6-8.5 hrs,0,4
+2022-12-05 09:37:58.747,21,Male,2 Lakhs - 6 Lakhs,Urban,Student,away from my family,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,4,5
+2022-12-05 09:38:43.278,20,Male,Less than 2 Lakhs,Urban,Student,away from my family,6-8.5 hrs,3-5.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,6-8.5 hrs,3,4
+2022-12-05 09:55:21.552,19,Male,Less than 2 Lakhs,Rural,Student,with my family,0-0.5 hrs,1-2.5 hrs,6-8.5 hrs,3-5.5 hrs,0-0.5 hrs,6-8.5 hrs,4,5
+2022-12-05 10:04:27.012,21,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,1-2.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,1-2.5 hrs,1-2.5 hrs,1,4
+2022-12-05 11:18:24.592,23,Male,More than 12 Lakhs,Urban,Full Time Employed,with my family,12+ hrs,0-0.5 hrs,6-8.5 hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,4,3
+2022-12-05 11:40:22.034,21,Male,2 Lakhs - 6 Lakhs,Urban,"Student, Unemployed",with my family,3-5.5 hrs,0-0.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,1,4
+2022-12-05 11:54:15.909,55,Male,2 Lakhs - 6 Lakhs,Urban,Full Time Employed,away from my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0,5
+2022-12-05 12:22:51.846,21,Female,Less than 2 Lakhs,Urban,"Student, Full Time Employed",with my family,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3,2
+2022-12-05 12:24:58.204,24,Male,2 Lakhs - 6 Lakhs,Urban,Student,away from my family,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,4,0
+2022-12-05 13:13:29.919,45,Female,More than 12 Lakhs,Urban,Full Time Employed,with my family,9-11.5 hrs,1-2.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0,2
+2022-12-05 13:27:22.974,20,Male,6 Lakhs - 12 Lakhs,Urban,Student,with my family,6-8.5 hrs,3-5.5 hrs,9-11.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,3,2
+2022-12-05 20:19:04.391,56,Female,6 Lakhs - 12 Lakhs,Urban,Self-employed,with my family,6-8.5 hrs,1-2.5 hrs,6-8.5 hrs,0-0.5 hrs,6-8.5 hrs,0-0.5 hrs,1,4
+2022-12-06 01:20:02.068,22,Male,2 Lakhs - 6 Lakhs,Urban,Student,away from my family,3-5.5 hrs,0-0.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,1,2
+2022-12-06 04:50:30.379,49,Male,More than 12 Lakhs,Urban,Full Time Employed,away from my family,9-11.5 hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,0-0.5 hrs,0,4
+2022-12-06 13:24:28.011,22,Male,More than 12 Lakhs,Urban,Full Time Employed,away from my family,9-11.5 hrs,1-2.5 hrs,3-5.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,4,1
+2022-12-07 01:25:51.283,21,Male,6 Lakhs - 12 Lakhs,Urban,Student,away from my family,1-2.5 hrs,3-5.5 hrs,9-11.5 hrs,0-0.5 hrs,0-0.5 hrs,1-2.5 hrs,0,3
+2022-12-08 08:13:57.770,19,Female,Less than 2 Lakhs,Urban,"Student, Unemployed",away from my family,9-11.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,1-2.5 hrs,0,2
+2022-12-08 23:08:52.652,23,Male,Less than 2 Lakhs,Urban,Student,away from my family,3-5.5 hrs,0-0.5 hrs,1-2.5 hrs,0-0.5 hrs,12+ hrs,3-5.5 hrs,5,2
+2022-12-09 03:34:26.357,18,Female,Less than 2 Lakhs,Urban,"Student, Unemployed",away from my family,3-5.5 hrs,1-2.5 hrs,9-11.5 hrs,3-5.5 hrs,0-0.5 hrs,12+ hrs,1,3
+2022-12-19 15:02:02.361,19,Male,2 Lakhs - 6 Lakhs,Urban,Student,with my family,6-8.5 hrs,0-0.5 hrs,6-8.5 hrs,9-11.5 hrs,3-5.5 hrs,3-5.5 hrs,1,3
+2023-01-01 07:00:38.239,22,Female,Less than 2 Lakhs,Urban,"Student, Self-employed",with my family,3-5.5 hrs,0-0.5 hrs,6-8.5 hrs,1-2.5 hrs,0-0.5 hrs,0-0.5 hrs,3,3
